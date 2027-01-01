@@ -16,19 +16,19 @@ B.Tech CSE, MIET Noida (AKTU)
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm an **AI/ML Developer** focused on building practical, end-to-end intelligent systems — from **data and model development to APIs, interfaces, and deployment**.
 
 My primary interests include:
 
-* 🤖 Machine Learning & Deep Learning
-* 👁️ Computer Vision
-* 🧠 Generative AI & LLM Applications
-* 🔎 RAG & AI-powered Search
-* ⚙️ AI API & Backend Development
-* 🌐 AI-powered Full-Stack Applications
-* 🚀 Model Deployment & Production Systems
+* Machine Learning & Deep Learning
+* Computer Vision
+* Generative AI & LLM Applications
+* RAG & AI-powered Search
+* AI API & Backend Development
+* AI-powered Full-Stack Applications
+* Model Deployment & Production Systems
 
 I've worked on multiple AI projects, participated in **5+ hackathons**, and completed **3 AI-focused internships**.
 
@@ -36,7 +36,7 @@ Currently, I'm focused on going deeper into **Computer Vision, CNNs, Vision Tran
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### AI / Machine Learning
 
@@ -68,7 +68,7 @@ Currently, I'm focused on going deeper into **Computer Vision, CNNs, Vision Tran
 ---
 
 
-## 📈 What I'm Working Towards
+## What I'm Working Towards
 
 My goal is to build AI systems that are not just experimental notebooks, but complete products:
 
